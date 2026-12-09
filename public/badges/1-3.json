@@ -1,0 +1,19 @@
+{
+  "name": "Aulas del futuro · Legado",
+  "description": "Reconocimiento soulbound de contribución acumulada. Prototipo académico Sepolia.",
+  "image": "ipfs://bafybeibvwtl4ygja7cryvsb7a7ek4m4nkjbbxzrqzywssvcfohoj3qkkm4/1-3.svg",
+  "attributes": [
+    {
+      "trait_type": "Proyecto",
+      "value": "Aulas del futuro"
+    },
+    {
+      "trait_type": "Nivel",
+      "value": "Legado"
+    },
+    {
+      "trait_type": "Transferible",
+      "value": "No"
+    }
+  ]
+}

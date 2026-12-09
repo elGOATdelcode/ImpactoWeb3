@@ -1,0 +1,7 @@
+[
+{"title":"Agua para todos","category":"Agua","description":"Instalación de filtros y captación de agua en comunidades con acceso limitado.","goal":10000,"tiers":[100,500,1500],"icon":"water","color":"#4f9fbd","location":"Comunidades rurales"},
+{"title":"Aulas del futuro","category":"Educación","description":"Equipamiento tecnológico y talleres de programación para estudiantes.","goal":15000,"tiers":[100,600,2000],"icon":"book","color":"#bd8255","location":"Escuelas públicas"},
+{"title":"Bosque vivo","category":"Medio ambiente","description":"Reforestación con especies nativas y monitoreo de supervivencia.","goal":12000,"tiers":[100,500,1500],"icon":"leaf","color":"#4c9476","location":"Áreas degradadas"},
+{"title":"Huellas de esperanza","category":"Bienestar animal","description":"Alimento, atención veterinaria y esterilización de animales rescatados.","goal":8000,"tiers":[100,400,1200],"icon":"paw","color":"#a17abc","location":"Refugios comunitarios"},
+{"title":"Salud sin fronteras","category":"Salud","description":"Material básico para brigadas de atención preventiva en zonas vulnerables.","goal":20000,"tiers":[100,800,2500],"icon":"heart","color":"#c16f75","location":"Brigadas rurales"}
+]

@@ -1,0 +1,19 @@
+{
+  "name": "Impacto comunitario · Impulso",
+  "description": "Reconocimiento soulbound de contribución acumulada. Prototipo académico Sepolia.",
+  "image": "ipfs://bafybeibvwtl4ygja7cryvsb7a7ek4m4nkjbbxzrqzywssvcfohoj3qkkm4/5-2.svg",
+  "attributes": [
+    {
+      "trait_type": "Proyecto",
+      "value": "Impacto comunitario"
+    },
+    {
+      "trait_type": "Nivel",
+      "value": "Impulso"
+    },
+    {
+      "trait_type": "Transferible",
+      "value": "No"
+    }
+  ]
+}
