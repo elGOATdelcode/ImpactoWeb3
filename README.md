@@ -116,29 +116,3 @@ El script intenta subir una carpeta de imágenes, después una carpeta de JSON c
 Manualmente: sube todos los SVG de `public/badges/` en una carpeta Pinata y obtén su CID. Edita los 18 JSON para que `image` sea `ipfs://CID_IMAGENES/0-1.svg` (con su nombre correspondiente); sube solo los JSON a una carpeta distinta. Configura la base `ipfs://CID_JSON/` con barra final, verificando las rutas. Los contratos no permiten modificar la base después del despliegue.
 
 
-### Evidencias
-
-En una campaña exitosa, el beneficiario sube voluntariamente un archivo público a Pinata desde su dashboard. Copia la URI del archivo y en el detalle de campaña selecciona el mismo archivo local. El navegador calcula su keccak256, registra hash y URI; el revisor contrasta el contenido y aprueba/rechaza. El contrato no verifica automáticamente que URI y hash correspondan. La interfaz muestra las últimas 30 evidencias públicas globales filtradas por proyecto y las últimas 50 en administración.
-
-## 8. Publicar en Vercel
-
-1. Antes de publicar, ejecuta el despliegue Sepolia y confirma `shared/deployment.json` con `chainId:11155111` y las cinco direcciones. No publiques un JSON del nodo local.
-2. Sube esta carpeta a un repositorio (sin `.env`, `node_modules`, artefactos ni claves). Importa el repositorio en Vercel. Framework Vite, comando `npm run build`, salida `dist`. La función serverless `api/data.js` se despliega con el sitio.
-3. En Environment Variables de Vercel agrega `SEPOLIA_RPC_URL` sin prefijo VITE_. No necesitas poner claves privadas, API Etherscan ni JWT de Pinata en Vercel. El backend solo lee. Despliega y verifica `/api/data?kind=projects`.
-4. Abre la URL HTTPS en el navegador integrado de MetaMask móvil, habilita redes de prueba y elige Sepolia. Conecta la wallet, compra COCO y realiza una donación. El diseño se adapta a celular. No se usa WalletConnect; requiere proveedor inyectado de MetaMask.
-
-Alternativa: ejecutar `npm run api` como servicio Express en Railway con el mismo JSON y RPC, `PORT` asignado por Railway; si eliges esta alternativa configura un proxy HTTPS `/api/data` de Vercel hacia el backend Railway. La ruta integrada de Vercel ya está lista sin Railway.
-
-## 9. Demo sugerida para exponer
-
-1. Abrir catálogo, ver cinco proyectos y metas.
-2. Conectar cuenta normal, verificar que no aparece administración.
-3. Comprar 1,000 COCO de prueba con 0.01 ETH Sepolia (más gas), o monto menor para la demo.
-4. Donar 100 COCO a Agua para todos: desbloquear Semilla. Donar otros 400: Impulso. Consultar Mi perfil y actividad, abrir transacción en Etherscan.
-5. Cambiar a cuenta administradora y crear campaña con meta pequeña (p.ej. 100 COCO, tiers 10/30/50). Donar con cuenta normal y finalizar al llegar a la meta.
-6. Con beneficiario, publicar evidencia; con un revisor independiente, aprobarla. En una segunda campaña, cancelar y solicitar reembolso desde cuenta donante; mostrar revocación del NFT.
-7. Mostrar terminal `npm test`, reporte `npm run coverage` y contratos verificados en Etherscan.
-
-
-Referencias de configuración: https://v2.hardhat.org/hardhat-runner/plugins/nomicfoundation-hardhat-verify 
-
